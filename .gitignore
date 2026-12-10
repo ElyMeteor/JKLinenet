@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+outputs/
+runs/
+cache/
+
+# Model weights are distributed through GitHub Releases, not git.
+model/*.pt
+model/*.pth
+
+# Large local inputs
+*.psd
+*.blend

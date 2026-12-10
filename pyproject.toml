@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "jklinenet"
+version = "1.0.0"
+description = "JKLinenet: lightweight anime lineart extraction from illustrations"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = [
+    "torch>=2.0",
+    "numpy>=1.24",
+    "pillow>=9.0",
+]
+
+[project.optional-dependencies]
+dev = ["torchvision>=0.15"]
+
+[tool.setuptools]
+packages = ["jkl"]
