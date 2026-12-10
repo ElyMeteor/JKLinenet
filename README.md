@@ -115,6 +115,17 @@ tools/      CLI inference scripts and selftest
 examples/   Cover, sample lineart outputs and original | lineart comparisons
 ```
 
+## Contributors
+
+<table>
+  <tr>
+    <td align="center" width="130"><a href="https://github.com/ElyMeteor"><img src="https://github.com/ElyMeteor.png?size=120" width="72" alt="ElyMeteor"><br><sub><b>ElyMeteor</b></sub></a></td>
+    <td align="center" width="130"><a href="https://github.com/grade2"><img src="https://github.com/grade2.png?size=120" width="72" alt="grade2"><br><sub><b>grade2</b></sub></a></td>
+  </tr>
+</table>
+
+Thanks to everyone who has contributed to this project.
+
 ## License
 
 This project is released under the [MIT License](LICENSE).
@@ -239,6 +250,17 @@ model/      预训练权重 (jkl_v1.pt)
 tools/      命令行推理脚本与自检工具
 examples/   封面图、示例线稿与原图|线稿对照图
 ```
+
+## 贡献者
+
+<table>
+  <tr>
+    <td align="center" width="130"><a href="https://github.com/ElyMeteor"><img src="https://github.com/ElyMeteor.png?size=120" width="72" alt="ElyMeteor"><br><sub><b>ElyMeteor</b></sub></a></td>
+    <td align="center" width="130"><a href="https://github.com/grade2"><img src="https://github.com/grade2.png?size=120" width="72" alt="grade2"><br><sub><b>grade2</b></sub></a></td>
+  </tr>
+</table>
+
+感谢所有为本项目做出贡献的人。
 
 ## 开源协议
 
