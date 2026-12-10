@@ -1,6 +1,6 @@
 # JKLinenet
 
-**[English](#jklinenet)** | **[简体中文](#中文)**
+**English** | **[简体中文](#中文)**
 
 <p align="center"><img src="examples/cover.png" alt="JKLinenet"></p>
 
@@ -125,7 +125,7 @@ ___
 
 # JKLinenet
 
-**[English](#jklinenet)** | **[简体中文](#中文)**
+**[English](#jklinenet)** | **简体中文**
 
 <p align="center"><img src="examples/cover.png" alt="JKLinenet"></p>
 
