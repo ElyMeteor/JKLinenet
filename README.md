@@ -1,5 +1,7 @@
 # JKLinenet
 
+**English** | [简体中文](README.zh-CN.md)
+
 A lightweight anime lineart extraction model (~8.85M parameters, ~34 MB weights) that turns illustrations into clean lineart at their original resolution.
 
 ![JKLinenet](examples/cover.png)
